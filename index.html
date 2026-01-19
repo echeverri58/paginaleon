@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>León Fredy Muñoz | Senador de la República</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&amp;family=Montserrat:wght@900&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              selva: "#06231D",
+              bello: "#B3EF26",
+              vainilla: "#EEEBDA",
+            },
+            fontFamily: {
+              display: ["Montserrat", "sans-serif"],
+              sans: ["Inter", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.5rem",
+              'xl': '1rem',
+              '2xl': '2rem',
+            },
+          },
+        },
+      };
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #06231D;
+            color: #B3EF26;
+        }
+        .text-selva { color: #06231D; }
+        .bg-selva { background-color: #06231D; }
+        .text-bello { color: #B3EF26; }
+        .bg-bello { background-color: #B3EF26; }
+        .border-bello { border-color: #B3EF26; }
+        .text-vainilla { color: #EEEBDA; }
+        .bg-vainilla { background-color: #EEEBDA; }
+        .border-vainilla { border-color: #EEEBDA; }
+        .logo-font {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -0.05em;
+        }.img-light {
+            filter: brightness(0) invert(1);
+        }::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #06231D; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B3EF26; 
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #EEEBDA; 
+        }
+    </style>
+</head>
+<body class="bg-selva text-vainilla antialiased selection:bg-bello selection:text-selva">
+<nav class="sticky top-0 z-50 bg-selva/90 backdrop-blur-md border-b border-bello/10">
+<div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<img alt="LEÓN Logo" src="logo.png" class="h-12"/>
+</div>
+<div class="hidden md:flex items-center gap-8 font-bold text-sm tracking-widest uppercase text-bello">
+<a class="hover:text-vainilla transition-colors" href="#inicio">Inicio</a>
+<a class="hover:text-vainilla transition-colors" href="#propuestas">Propuestas</a>
+<a class="hover:text-vainilla transition-colors" href="#trayectoria">Trayectoria</a>
+<a class="hover:text-vainilla transition-colors" href="#noticias">Noticias</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="bg-vainilla text-selva px-6 py-3 rounded-full font-bold hover:bg-bello hover:scale-105 transition-all shadow-[0_0_20px_rgba(179,239,38,0.3)] uppercase text-sm tracking-wider" href="#contacto">
+                    Únete
+                </a>
+</div>
+</div>
+</nav>
+<section class="relative overflow-hidden min-h-[90vh] flex items-center pt-10" id="inicio">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-bello/5 to-transparent pointer-events-none"></div>
+<div class="absolute -top-20 -left-20 w-96 h-96 bg-bello/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center py-12 relative z-10">
+<div class="order-2 lg:order-1">
+<span class="inline-flex items-center gap-2 py-2 px-4 rounded-full border border-bello/30 bg-bello/10 text-bello font-bold text-xs uppercase tracking-widest mb-8">
+<span class="w-2 h-2 rounded-full bg-bello animate-pulse"></span>
+                    Senador de la República
+                </span>
+<h1 class="text-6xl md:text-8xl font-display font-black text-bello leading-[0.9] mb-8 drop-shadow-lg">
+                    LEÓN FREDY<br/><span class="text-white">MUÑOZ</span>
+</h1>
+<p class="text-xl text-vainilla/90 max-w-lg mb-12 leading-relaxed font-light border-l-4 border-bello pl-6">
+                    Trabajando por una Colombia más justa, transparente y con oportunidades para todos. Nuestra voz en el Senado es la voz del cambio real.
+                </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-bello text-selva px-8 py-4 rounded-xl font-bold text-lg hover:bg-vainilla hover:scale-105 transition-all flex items-center gap-3 shadow-[0_0_30px_rgba(179,239,38,0.4)]">
+                        Conoce mis Propuestas
+                        <span class="material-icons">arrow_forward</span>
+</button>
+<button class="border border-bello text-bello px-8 py-4 rounded-xl font-bold text-lg hover:bg-bello hover:text-selva transition-all">
+                        Ver Trayectoria
+                    </button>
+</div>
+</div>
+<div class="relative order-1 lg:order-2">
+<div class="absolute inset-0 bg-bello/20 rounded-full blur-[80px] scale-90"></div>
+<div class="relative rounded-[2.5rem] p-2 border border-bello/30 bg-selva/50 backdrop-blur-sm">
+<img alt="León Fredy Muñoz" class="relative w-full aspect-square object-cover rounded-[2rem] shadow-2xl grayscale hover:grayscale-0 transition-all duration-700" src="leon.jpg"/>
+</div>
+<div class="absolute -bottom-8 -left-8 bg-selva border border-bello/20 p-6 rounded-2xl hidden md:block shadow-xl max-w-xs">
+<div class="flex items-center gap-4">
+<div class="bg-bello text-selva p-3 rounded-xl">
+<span class="material-icons text-3xl">verified</span>
+</div>
+<div>
+<p class="text-3xl font-black text-white">+20 Años</p>
+<p class="text-xs text-bello uppercase tracking-widest font-bold">Liderazgo Social</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-selva py-16 border-y border-bello/10 relative">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12 relative z-10">
+<div class="text-center group hover:-translate-y-1 transition-transform">
+<p class="text-bello text-5xl font-black mb-2 group-hover:drop-shadow-[0_0_10px_rgba(179,239,38,0.5)] transition-all">45+</p>
+<p class="text-vainilla text-xs font-bold uppercase tracking-[0.2em] border-t border-bello/30 pt-4 inline-block">Proyectos de Ley</p>
+</div>
+<div class="text-center group hover:-translate-y-1 transition-transform">
+<p class="text-bello text-5xl font-black mb-2 group-hover:drop-shadow-[0_0_10px_rgba(179,239,38,0.5)] transition-all">100%</p>
+<p class="text-vainilla text-xs font-bold uppercase tracking-[0.2em] border-t border-bello/30 pt-4 inline-block">Transparencia</p>
+</div>
+<div class="text-center group hover:-translate-y-1 transition-transform">
+<p class="text-bello text-5xl font-black mb-2 group-hover:drop-shadow-[0_0_10px_rgba(179,239,38,0.5)] transition-all">24/7</p>
+<p class="text-vainilla text-xs font-bold uppercase tracking-[0.2em] border-t border-bello/30 pt-4 inline-block">Servicio Social</p>
+</div>
+<div class="text-center group hover:-translate-y-1 transition-transform">
+<p class="text-bello text-5xl font-black mb-2 group-hover:drop-shadow-[0_0_10px_rgba(179,239,38,0.5)] transition-all">32</p>
+<p class="text-vainilla text-xs font-bold uppercase tracking-[0.2em] border-t border-bello/30 pt-4 inline-block">Departamentos</p>
+</div>
+</div>
+</section>
+<section class="py-24 bg-selva relative" id="propuestas">
+<div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-bello/20 to-transparent"></div>
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-20 text-center">
+<span class="text-vainilla text-sm font-bold tracking-[0.3em] uppercase mb-4 block">Agenda Legislativa</span>
+<h2 class="text-4xl md:text-5xl font-display font-black text-white mb-6">Propuestas de <span class="text-bello underline decoration-4 decoration-vainilla/30 underline-offset-4">Cambio</span></h2>
+<p class="text-vainilla/70 text-lg max-w-2xl mx-auto">Nuestro compromiso es con el pueblo. Estos son los ejes fundamentales de nuestra gestión legislativa.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="group bg-selva p-1 rounded-2xl bg-gradient-to-br from-bello/40 to-transparent hover:to-bello/40 transition-all duration-500">
+<div class="bg-[#082a23] h-full p-8 rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons text-9xl text-bello">gavel</span>
+</div>
+<div class="w-16 h-16 bg-bello rounded-lg flex items-center justify-center mb-8 shadow-[0_0_20px_rgba(179,239,38,0.3)]">
+<span class="material-icons text-3xl text-selva">gavel</span>
+</div>
+<h3 class="text-2xl font-bold text-bello mb-4 font-display">Reforma a la Justicia</h3>
+<p class="text-vainilla/80 leading-relaxed text-sm">
+                            Buscamos una justicia más ágil, cercana al ciudadano y libre de presiones políticas para garantizar la equidad y el debido proceso en todo el territorio.
+                        </p>
+</div>
+</div>
+<div class="group bg-selva p-1 rounded-2xl bg-gradient-to-br from-bello/40 to-transparent hover:to-bello/40 transition-all duration-500">
+<div class="bg-[#082a23] h-full p-8 rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons text-9xl text-bello">school</span>
+</div>
+<div class="w-16 h-16 bg-bello rounded-lg flex items-center justify-center mb-8 shadow-[0_0_20px_rgba(179,239,38,0.3)]">
+<span class="material-icons text-3xl text-selva">school</span>
+</div>
+<h3 class="text-2xl font-bold text-bello mb-4 font-display">Educación Gratuita</h3>
+<p class="text-vainilla/80 leading-relaxed text-sm">
+                            Fortalecimiento de la educación pública superior para que ningún joven se quede sin estudiar por falta de recursos. La educación es un derecho, no un privilegio.
+                        </p>
+</div>
+</div>
+<div class="group bg-selva p-1 rounded-2xl bg-gradient-to-br from-bello/40 to-transparent hover:to-bello/40 transition-all duration-500">
+<div class="bg-[#082a23] h-full p-8 rounded-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-icons text-9xl text-bello">eco</span>
+</div>
+<div class="w-16 h-16 bg-bello rounded-lg flex items-center justify-center mb-8 shadow-[0_0_20px_rgba(179,239,38,0.3)]">
+<span class="material-icons text-3xl text-selva">eco</span>
+</div>
+<h3 class="text-2xl font-bold text-bello mb-4 font-display">Defensa del Territorio</h3>
+<p class="text-vainilla/80 leading-relaxed text-sm">
+                            Protección de nuestros recursos naturales y páramos frente a la explotación indiscriminada y el cambio climático. El agua vale más que el oro.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-[#051F1A] border-y border-bello/5" id="trayectoria">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+<div class="relative group">
+<div class="absolute -inset-2 bg-bello rounded-3xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl relative border border-bello/20">
+<img alt="Sesión en el Senado" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500" src="lucha.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-selva via-transparent to-transparent"></div>
+</div>
+<div class="absolute -top-6 -right-6 w-40 h-40 bg-bello rounded-full flex items-center justify-center p-4 transform rotate-12 shadow-[0_0_30px_rgba(179,239,38,0.3)] hidden lg:flex">
+<p class="text-selva font-display font-black text-center text-sm leading-tight uppercase">Historia<br/>de<br/>Lucha</p>
+</div>
+</div>
+<div>
+<h2 class="text-4xl font-display font-black text-white mb-10 uppercase italic tracking-tighter leading-tight">
+                    Una vida dedicada al <br/><span class="text-bello drop-shadow-[0_0_15px_rgba(179,239,38,0.5)]">servicio público</span>
+</h2>
+<div class="space-y-10 border-l border-bello/20 pl-10 relative">
+<div class="relative">
+<span class="absolute -left-[3.25rem] top-0 w-6 h-6 rounded-full bg-selva border-2 border-bello flex items-center justify-center">
+<span class="w-2 h-2 rounded-full bg-bello"></span>
+</span>
+<h4 class="text-xl font-bold text-bello mb-2 font-display">Liderazgo Comunitario</h4>
+<p class="text-vainilla/70">Inició su camino trabajando de la mano con las comunidades más vulnerables, entendiendo sus necesidades reales desde la base.</p>
+</div>
+<div class="relative">
+<span class="absolute -left-[3.25rem] top-0 w-6 h-6 rounded-full bg-selva border-2 border-bello flex items-center justify-center">
+<span class="w-2 h-2 rounded-full bg-bello"></span>
+</span>
+<h4 class="text-xl font-bold text-bello mb-2 font-display">Cámara de Representantes</h4>
+<p class="text-vainilla/70">Destacada labor legislativa donde lideró importantes debates de control político contra la corrupción y el mal manejo de recursos.</p>
+</div>
+<div class="relative">
+<span class="absolute -left-[3.25rem] top-0 w-6 h-6 rounded-full bg-selva border-2 border-bello flex items-center justify-center shadow-[0_0_10px_rgba(179,239,38,0.6)]">
+<span class="w-2 h-2 rounded-full bg-bello"></span>
+</span>
+<h4 class="text-xl font-bold text-bello mb-2 font-display">Senado de la República</h4>
+<p class="text-vainilla/70">Consolidando una agenda legislativa enfocada en la transparencia institucional, los derechos humanos y la paz total.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-selva" id="noticias">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 border-b border-bello/10 pb-8">
+<div>
+<h2 class="text-4xl font-display font-black text-white mb-2 uppercase">Actualidad Legislativa</h2>
+<p class="text-bello font-medium">Mantente informado sobre nuestras últimas acciones.</p>
+</div>
+<a class="text-vainilla hover:text-bello font-bold flex items-center gap-2 group transition-colors text-sm uppercase tracking-widest" href="#">
+                    Ver todas
+                    <span class="material-icons group-hover:translate-x-1 transition-transform text-bello">arrow_forward</span>
+</a>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<article class="group bg-[#082a23] rounded-2xl overflow-hidden border border-bello/10 hover:border-bello/50 transition-all duration-300 hover:-translate-y-2">
+<div class="aspect-video overflow-hidden relative">
+<div class="absolute inset-0 bg-bello/20 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+<img alt="Debate Congreso" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAd0yIbpcNnjN6C25KvATCilnXFH_J-nelnq85hDJwLXr4Vy77Vr8SOSuu4mqeRvxC3I59stEIbwe60QkFBSKaoGWVD3qEceTZTePAWLn2Mswrw-YT6bGGXfoi5bjaJvZckYw1vL_SJ6jaSqv2QeBrKMGv-2G8w0tIOA6aqnmINFYHPH0z0VUj6_HSbwTg1OCCgdnU7V3M6yFT-TqOmpjaR-dy0e9njpo5DFckjX3nE8E6mgBT0dIlXYgZ6zWgcioD_1akfkM4vzuVH"/>
+</div>
+<div class="p-8">
+<span class="text-[10px] font-black text-selva bg-bello px-2 py-1 rounded mb-4 inline-block uppercase tracking-wider">Debate de Control</span>
+<h4 class="text-xl font-bold text-white mb-3 leading-tight group-hover:text-bello transition-colors">Histórica denuncia sobre irregularidades en contratación pública.</h4>
+<p class="text-vainilla/60 text-sm mb-6">El senador León Fredy Muñoz presentó pruebas contundentes sobre el mal manejo de recursos...</p>
+<time class="text-xs font-bold text-bello/60 flex items-center gap-1">
+<span class="material-icons text-sm">calendar_today</span> 19 de enero, 2026
+                        </time>
+</div>
+</article>
+<article class="group bg-[#082a23] rounded-2xl overflow-hidden border border-bello/10 hover:border-bello/50 transition-all duration-300 hover:-translate-y-2">
+<div class="aspect-video overflow-hidden relative">
+<div class="absolute inset-0 bg-bello/20 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+<img alt="Reunión comunidad" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDts6qcoYb2FVbtxF1eLEInAlVgYbgTbAdw2-3_O-g1K0_PUL88pRutNsLXYohSDmZOQ0gzzW3p1HtMJrS--_ZAEEGV3TmqWNPk01-sqOASb1RqNpFpLO-dCQK1jfK4jVLMClJ_MEMcdudRuwJTtann4BhaXwbhxkR88npy9F3g66jdMvpaOmOraumn6Pl1IfSqGMEy2ybEy4OUhr0o3_tixutLiPlHV4hZGfeACaCnDKrNX0XHEiv2jp4gcjd9YpzSqrtoKwfVLrH"/>
+</div>
+<div class="p-8">
+<span class="text-[10px] font-black text-selva bg-bello px-2 py-1 rounded mb-4 inline-block uppercase tracking-wider">Agenda Regional</span>
+<h4 class="text-xl font-bold text-white mb-3 leading-tight group-hover:text-bello transition-colors">Diálogo abierto con líderes comunitarios en Antioquia.</h4>
+<p class="text-vainilla/60 text-sm mb-6">Recorriendo el territorio para escuchar de primera mano las necesidades de nuestra gente...</p>
+<time class="text-xs font-bold text-bello/60 flex items-center gap-1">
+<span class="material-icons text-sm">calendar_today</span> 19 de enero, 2026
+                        </time>
+</div>
+</article>
+<article class="group bg-[#082a23] rounded-2xl overflow-hidden border border-bello/10 hover:border-bello/50 transition-all duration-300 hover:-translate-y-2">
+<div class="aspect-video overflow-hidden relative">
+<div class="absolute inset-0 bg-bello/20 opacity-0 group-hover:opacity-100 transition-opacity z-10"></div>
+<img alt="Medio ambiente" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyGA6KNUFRkwzhX9oR28__cl9wDOFhq67aKw13ojJ4VsgG4y9aMlBrC36-F6vinAfZ1-UWTrDDWBPwAKKC8SCWGhQ-ASB7KTVaGiWh_ftajcsF0uydewocX0YehfGPWxhyyVjmnVhwL7hNiF8EYTP5F-xVolZjY6kexGgW5NXBKzfK3dXrNdYr_QrjERN54FjhFMnZ_qLdBESsvw8pRVFBfA99DxkPmpZ7KbwxczpZUJh2N5Aem0PiJh40KjvXK3RKqrp0ESwR2Ehf"/>
+</div>
+<div class="p-8">
+<span class="text-[10px] font-black text-selva bg-bello px-2 py-1 rounded mb-4 inline-block uppercase tracking-wider">Proyectos de Ley</span>
+<h4 class="text-xl font-bold text-white mb-3 leading-tight group-hover:text-bello transition-colors">Nueva iniciativa legislativa para la protección de cuencas.</h4>
+<p class="text-vainilla/60 text-sm mb-6">Radicamos un proyecto que busca blindar legalmente las principales fuentes hídricas del país...</p>
+<time class="text-xs font-bold text-bello/60 flex items-center gap-1">
+<span class="material-icons text-sm">calendar_today</span> 19 de enero, 2026
+                        </time>
+</div>
+</article>
+</div>
+</div>
+</section>
+<footer class="bg-selva pt-20 pb-10 border-t border-bello/20" id="contacto">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-4 gap-12 mb-20">
+<div class="md:col-span-2">
+<img alt="LEÓN Logo" class="h-16 w-auto mb-8 img-light" src="logo.png"/>
+<h3 class="text-3xl font-display font-black mb-6 text-bello">ÚNETE AL CAMBIO</h3>
+<p class="text-vainilla/70 max-w-md mb-8 text-lg font-light">
+                        Tu apoyo es fundamental para seguir construyendo una política transparente y al servicio de todos los colombianos.
+                    </p>
+<div class="flex gap-4">
+<a class="w-12 h-12 rounded-xl bg-bello/10 text-bello flex items-center justify-center hover:bg-bello hover:text-selva transition-all" href="#">
+<span class="material-icons">facebook</span>
+</a>
+<a class="w-12 h-12 rounded-xl bg-bello/10 text-bello flex items-center justify-center hover:bg-bello hover:text-selva transition-all" href="#">
+<span class="material-icons">alternate_email</span>
+</a>
+<a class="w-12 h-12 rounded-xl bg-bello/10 text-bello flex items-center justify-center hover:bg-bello hover:text-selva transition-all" href="#">
+<span class="material-icons">camera_alt</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-6 text-bello uppercase tracking-widest border-b border-bello/30 pb-2 inline-block">Navegación</h4>
+<ul class="space-y-4 text-vainilla/70">
+<li><a class="hover:text-bello transition-colors flex items-center gap-2" href="#inicio"><span class="w-1 h-1 bg-bello rounded-full"></span>Inicio</a></li>
+<li><a class="hover:text-bello transition-colors flex items-center gap-2" href="#propuestas"><span class="w-1 h-1 bg-bello rounded-full"></span>Propuestas</a></li>
+<li><a class="hover:text-bello transition-colors flex items-center gap-2" href="#trayectoria"><span class="w-1 h-1 bg-bello rounded-full"></span>Trayectoria</a></li>
+<li><a class="hover:text-bello transition-colors flex items-center gap-2" href="#noticias"><span class="w-1 h-1 bg-bello rounded-full"></span>Noticias</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-lg mb-6 text-bello uppercase tracking-widest border-b border-bello/30 pb-2 inline-block">Contacto</h4>
+<ul class="space-y-6 text-vainilla/70">
+<li class="flex items-start gap-3">
+<span class="material-icons text-bello mt-1">mail</span>
+<div>
+<span class="block text-xs uppercase text-bello/50 font-bold">Email</span>
+                                contacto@leonfredymunoz.com
+                            </div>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-icons text-bello mt-1">location_on</span>
+<div>
+<span class="block text-xs uppercase text-bello/50 font-bold">Oficina</span>
+                                Congreso de la República, Bogotá
+                            </div>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-bello/10 pt-10 text-center text-vainilla/40 text-sm flex flex-col md:flex-row justify-between items-center gap-4">
+<p>© 2024 León Fredy Muñoz - Senador de la República.</p>
+<div class="flex gap-4 text-xs font-bold uppercase tracking-wider">
+<a class="hover:text-bello transition-colors" href="#">Política de Privacidad</a>
+<a class="hover:text-bello transition-colors" href="#">Términos de Uso</a>
+</div>
+</div>
+</div>
+</footer>
+
+</body></html>
